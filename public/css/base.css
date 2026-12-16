@@ -46,6 +46,13 @@ body, html {
   outline-offset: -1px;
 }
 
+/* 1216: 中等宽度(992~1199)侧栏只有 46px, 原来一字一行、最后一项顶到底部图标; 收窄左右内边距让两个字排一行 */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .aside1 > .nav > li > a {
+    padding: 10px 4px;
+  }
+}
+
 .aside1> .nav > li > a:hover {
   color:#fff;
   background-color: #444;
